@@ -1,5 +1,17 @@
 # Koilon Scale E8
 
+<p align="center">
+  <a href="https://portemann.github.io/koilon-scale-e8/">
+    <img src="https://img.shields.io/badge/GitHub%20Pages-Active-success?logo=github" alt="GitHub Pages">
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT">
+  </a>
+  <a href="https://zenodo.org/">
+    <img src="https://img.shields.io/badge/DOI-Zenodo%20%28pending%29-blue" alt="DOI">
+  </a>
+</p>
+
 > **Correspondance entre la structure musicale du Koilon (2^(1/12)), les algèbres de Lie exceptionnelles (E₈), et la limite causale du tableau périodique (Z_max ≈ 179).**
 
 ---
@@ -67,7 +79,8 @@ koilon-scale-e8/
 │   └── module_factorization.csv  # Factorisation sqf ↔ algèbres de Lie
 ├── docs/
 │   ├── article.md                # Article complet (Markdown)
-│   └── article.html              # Article complet (HTML)
+│   ├── article.html              # Article complet (HTML)
+│   └── index.html                # Landing page GitHub Pages
 ├── src/
 │   ├── analyse_decroissance_ANU.py   # Analyse N(Z)/N(Z-1)
 │   ├── analyse_sqf_musique.py        # Connexion E₈ ↔ intervalles musicaux
@@ -107,7 +120,7 @@ Si vous utilisez ces résultats, citez :
   year = {2026},
   month = {aug},
   url = {https://github.com/PORTEMANN/koilon-scale-e8},
-  note = {DOI: [à venir via Zenodo]}
+  note = {DOI: pending — register at https://zenodo.org/}
 }
 ```
 
