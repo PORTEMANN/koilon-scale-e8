@@ -1,0 +1,10 @@
+module,N,factorization,s,sqf,algebra,roots,type
+H3,3,3^1,1,3,A2,3 simples,triplet
+B5,5,5^1,1,5,-,5 pentagone,coquille pure
+Ad6,6,2*3,1,6,A2,6 totales,paire triplets
+N20,20,2^2*5,2,5,-,20 faces icosaedre,coquille pure
+N24,24,2^3*3,2,6,D4,24 racines,coquille hybride
+N63,63,3^2*7,3,7,E7,63 racines positives,coquille pure
+Yt44,44,2^2*11,2,11,-,famille p=11,coquille pure
+Ne120,120,2^3*3*5,2,30,E8,120 racines positives,coquille pure
+N110,110,2*5*11,1,110,-,agregat squarefree,agregat
