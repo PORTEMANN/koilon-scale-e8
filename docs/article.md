@@ -245,7 +245,7 @@ Le tableau périodique est une **partition musicale** écrite dans le Koïlon :
 
 - **Dépôt GitHub** : https://github.com/PORTEMANN/koilon-scale-e8
 - **Site** : https://histoire-des-sciences.eu
-- **DOI** : [À venir via Zenodo]
+- **DOI** : [À venir via Zenodo](https://zenodo.org/) — créer une release GitHub pour générer le DOI automatiquement
 
 ---
 
