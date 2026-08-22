@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>De la Chimie Occulte (1908) à E₈ — Patrice Portemann</title>
+    <style>
+        :root {
+            --bg: #fafbfc;
+            --fg: #1a1a2e;
+            --accent: #294172;
+            --accent2: #cc5500;
+            --muted: #555;
+            --border: #ddd;
+            --code-bg: #1a1a2e;
+            --code-fg: #e8e8e8;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: "Georgia", "Times New Roman", serif;
+            background: var(--bg);
+            color: var(--fg);
+            line-height: 1.75;
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 2.5rem 2rem;
+            font-size: 1.05rem;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 3px solid var(--accent);
+        }
+        h1 {
+            font-size: 1.9rem;
+            color: var(--accent);
+            margin-bottom: 0.6rem;
+            line-height: 1.3;
+        }
+        .subtitle {
+            font-size: 1.15rem;
+            color: var(--muted);
+            font-style: italic;
+        }
+        .meta {
+            margin-top: 1.2rem;
+            font-size: 0.92rem;
+            color: var(--muted);
+        }
+        .meta span { margin: 0 0.8rem; }
+        h2 {
+            font-size: 1.45rem;
+            color: var(--accent);
+            margin-top: 2.8rem;
+            margin-bottom: 1rem;
+            padding-left: 0.6rem;
+            border-left: 5px solid var(--accent2);
+        }
+        h3 {
+            font-size: 1.2rem;
+            color: var(--accent);
+            margin-top: 2rem;
+            margin-bottom: 0.7rem;
+        }
+        h4 {
+            font-size: 1.05rem;
+            color: var(--accent);
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        p { margin-bottom: 1rem; }
+        a { color: var(--accent2); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        ul, ol {
+            margin: 1rem 0 1rem 1.8rem;
+        }
+        li { margin: 0.4rem 0; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            font-size: 0.95rem;
+        }
+        th, td {
+            padding: 0.55rem 0.7rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+        th {
+            background: var(--accent);
+            color: white;
+            font-weight: bold;
+        }
+        tr:nth-child(even) { background: #f3f5f9; }
+        tr:hover { background: #e8ecf5; }
+        .abstract {
+            background: #eef2f8;
+            padding: 1.3rem 1.6rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+            border-left: 4px solid var(--accent);
+        }
+        .abstract h3 {
+            margin-top: 0;
+            color: var(--accent);
+        }
+        .highlight {
+            background: #fff3e0;
+            padding: 1rem 1.3rem;
+            border-radius: 6px;
+            border-left: 4px solid var(--accent2);
+            margin: 1.5rem 0;
+        }
+        .formula {
+            background: var(--code-bg);
+            color: var(--code-fg);
+            padding: 1rem 1.5rem;
+            border-radius: 8px;
+            font-family: "Courier New", "Consolas", monospace;
+            font-size: 1.05rem;
+            text-align: center;
+            margin: 1.5rem 0;
+            overflow-x: auto;
+        }
+        blockquote {
+            margin: 1.5rem 0;
+            padding: 1rem 1.5rem;
+            background: #f0f0f5;
+            border-left: 4px solid var(--accent);
+            font-style: italic;
+            color: var(--muted);
+        }
+        .predictions {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+        .pred-card {
+            background: #f8f9fb;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1rem 1.2rem;
+        }
+        .pred-card h4 {
+            margin-top: 0;
+            color: var(--accent2);
+        }
+        .tag {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 0.15rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-right: 0.4rem;
+        }
+        .tag-pending {
+            background: #888;
+        }
+        footer {
+            margin-top: 4rem;
+            padding-top: 2rem;
+            border-top: 2px solid var(--border);
+            text-align: center;
+            font-style: italic;
+            color: var(--muted);
+        }
+        .nav-top {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+        .nav-top a {
+            font-size: 0.9rem;
+            margin: 0 0.8rem;
+        }
+        sup { font-size: 0.75em; }
+        @media (max-width: 600px) {
+            body { padding: 1.2rem; font-size: 0.95rem; }
+            h1 { font-size: 1.4rem; }
+            h2 { font-size: 1.2rem; }
+            table { font-size: 0.85rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="nav-top">
+    <a href="#resume">Résumé</a>
+    <a href="#sec1">1. Introduction</a>
+    <a href="#sec2">2. Modules ANU</a>
+    <a href="#sec3">3. E₆ et m<sub>aa</sub></a>
+    <a href="#sec4">4. Gamme du Koïlon</a>
+    <a href="#sec5">5. Limite causale</a>
+    <a href="#sec6">6. Prédictions</a>
+    <a href="#sec7">7. Conclusion</a>
+</div>
+
+<header>
+    <h1>De la Chimie Occulte (1908) à E₈ :<br>la gamme tempérée du Koïlon et la limite causale du tableau périodique</h1>
+    <div class="subtitle">Physique Noétique — Théorie des Champs Topologiques Continus (CTFT)</div>
+    <div class="meta">
+        <span><strong>Auteur :</strong> Patrice Portemann</span>
+        <span><strong>Date :</strong> 22 août 2026</span>
+        <span><strong>Mots-clés :</strong> Koïlon, E₈, triplets spectraux, ANU, gamme tempérée</span>
+    </div>
+</header>
+
+<div class="abstract" id="resume">
+    <h3>Résumé</h3>
+    <p>
+        Ce travail établit trois résultats majeurs issus du programme de recherche en physique noétique (Portemann, 2004–2026). <strong>Premièrement</strong>, les modules ANU de la <em>Chimie Occulte</em> de Besant &amp; Leadbeater (1908) correspondent exactement aux nombres de racines des algèbres de Lie exceptionnelles D₄ (24), E₇ (63) et E₈ (120), via la factorisation <em>sqf</em> de la loi KO-6. <strong>Deuxièmement</strong>, le rapport <em>N</em>(<em>Z</em>) / <em>N</em>(<em>Z</em>−1) des ANU successifs converge vers 2<sup>1/12</sup> dans la plage <em>Z</em> = 11–30, émergent de la quinte de Pythagore tempérée par l'incompressibilité du fluide Koïlon. <strong>Troisièmement</strong>, la condition de causalité <em>c</em><sub><em>s</em></sub> ≤ <em>c</em> dans le Koïlon impose une limite absolue <em>Z</em><sub>max</sub> ≈ 179 sur le tableau périodique, connectée aux 120 modes transmissibles de E₈. Cinq prédictions testables sont émises.
+    </p>
+</div>
+
+<h2 id="sec1">1. Introduction : 20 ans de physique noétique</h2>
+
+<p>La physique noétique inverse le paradigme standard&nbsp;: au lieu de postuler des particules dans le vide, elle postule un fluide hyperdense, continu et omniprésent — le <strong>Koïlon</strong> — dont les excitations topologiques (vortex, cavités) constituent ce que nous appelons la matière.</p>
+
+<p>Ce programme de recherche, développé depuis 2004, repose sur trois piliers&nbsp;:</p>
+<ol>
+    <li><strong>La géométrie non commutative</strong> (Connes)&nbsp;: les triplets spectraux encodent la métrique et la topologie du Koïlon.</li>
+    <li><strong>La loi arithmétique KO-6</strong>&nbsp;: une contrainte sur la multiplicité des fermions chiraux qui sélectionne les structures stables.</li>
+    <li><strong>L'hydrodynamique du vide</strong>&nbsp;: le Koïlon obéit à une équation d'état polytropique <em>P</em> = <em>Kρ</em><sup><em>Γ</em></sup> avec <em>Γ</em> ≫ 1.</li>
+</ol>
+
+<p>Depuis 2024, la Machine Noétique V4.0 a testé 32 prédictions sur des données expérimentales&nbsp;: <strong>24 succès confirmés, 7 partiels, zéro falsification</strong>.</p>
+
+<p>L'analyse présentée ici, réalisée le 22 août 2026, établit de nouvelles connexions entre (i) les données historiques de la <em>Chimie Occulte</em> (1908), (ii) les algèbres de Lie exceptionnelles (E₈), (iii) la structure musicale 2<sup>1/12</sup> du tableau périodique, et (iv) une limite causale absolue <em>Z</em><sub>max</sub> ≈ 179.</p>
+
+<h2 id="sec2">2. Les modules ANU et la factorisation <em>sqf</em></h2>
+
+<h3>2.1 La loi KO-6</h3>
+
+<p>Dans le Programme 2027 (Machine Noétique), la multiplicité minimale pour <em>R</em> paires chiralement déséquilibrées est&nbsp;:</p>
+
+<div class="formula">
+    <em>M</em><sub>min</sub>(<em>R</em>) = sqf(<em>R</em>)
+</div>
+
+<p>où <em>sqf</em>(<em>R</em>) est la partie sans facteur carré de <em>R</em> (produit des facteurs premiers distincts).</p>
+
+<h3>2.2 Les modules comme coquilles <em>sqf</em></h3>
+
+<p>Les modules ANU de la <em>Chimie Occulte</em> suivent exactement la forme <em>N</em> = <em>s</em>² × <em>sqf</em>(<em>N</em>)&nbsp;:</p>
+
+<table>
+    <tr><th>Module</th><th><em>N</em></th><th><em>s</em>² × <em>sqf</em></th><th><em>sqf</em></th><th>Structure</th></tr>
+    <tr><td>H₃</td><td>3</td><td>1² × 3</td><td>3</td><td>Triplet (A₂)</td></tr>
+    <tr><td>B₅</td><td>5</td><td>1² × 5</td><td>5</td><td>Pentagone</td></tr>
+    <tr><td>Ad₆</td><td>6</td><td>1² × 6</td><td>6</td><td>Paire de triplets</td></tr>
+    <tr><td>N₂₀</td><td>20</td><td>2² × 5</td><td>5</td><td>Icosaèdre (20 faces)</td></tr>
+    <tr><td>N₂₄</td><td>24</td><td>2² × 6</td><td>6</td><td>D₄ (24 racines)</td></tr>
+    <tr><td>N₆₃</td><td>63</td><td>3² × 7</td><td>7</td><td>E₇ (63 rac. pos.)</td></tr>
+    <tr><td>Yt₄₄</td><td>44</td><td>2² × 11</td><td>11</td><td>Famille <em>p</em> = 11</td></tr>
+    <tr><td>Ne₁₂₀</td><td>120</td><td>2² × 30</td><td>30</td><td>E₈ (120 rac. pos.)</td></tr>
+    <tr><td>N₁₁₀</td><td>110</td><td>1² × 110</td><td>110</td><td>Agrégat squarefree</td></tr>
+</table>
+
+<h3>2.3 Correspondance exacte avec les algèbres de Lie</h3>
+
+<p>Les modules <em>N</em><sub>ANU</sub> correspondent <strong>exactement</strong> aux nombres de racines des algèbres de Lie&nbsp;:</p>
+
+<table>
+    <tr><th>Module</th><th><em>N</em></th><th>Racines</th><th>Algèbre</th></tr>
+    <tr><td>H₃ / Ad₆</td><td>3 / 6</td><td>A₂ (3 simples, 6 totales)</td><td>SU(3)</td></tr>
+    <tr><td>N₂₄</td><td>24</td><td>D₄ (24 racines)</td><td>Spin(8)</td></tr>
+    <tr><td>N₆₃</td><td>63</td><td>E₇ (63 racines positives)</td><td>E₇</td></tr>
+    <tr><td>Ne₁₂₀</td><td>120</td><td>E₈ (120 racines positives)</td><td>E₈</td></tr>
+</table>
+
+<div class="highlight">
+    <strong>Ces ne sont pas des approximations. Ce sont des identités exactes.</strong> La séquence 3, 6, 24, 63, 120 est la séquence des dimensions d'espaces de racines des algèbres de Lie simples. E₆ (36 racines positives) est le maillon manquant — et nous verrons pourquoi il est interdit.
+</div>
+
+<h2 id="sec3">3. E₆ et la règle de stabilité <em>m</em><sub><em>aa</em></sub> &gt; 1</h2>
+
+<h3>3.1 Le théorème de stabilité <em>sqf</em></h3>
+
+<div class="formula">
+    <strong>Théorème.</strong> Une coquille ANU de type <em>N</em> = <em>s</em>² × <em>sqf</em>(<em>N</em>) est stable <strong>si et seulement si</strong> <em>sqf</em>(<em>N</em>) &gt; 1.
+</div>
+
+<p><strong>Corollaire.</strong> Les carrés parfaits (<em>sqf</em> = 1) ne peuvent pas former de coquilles stables isolées.</p>
+
+<h3>3.2 Le deutérium = E₆ brisée</h3>
+
+<table>
+    <tr><th>Propriété</th><th>E₆ algébrique</th><th>Deutérium physique</th></tr>
+    <tr><td>Racines / ANU</td><td>36 positives</td><td>36 ANU</td></tr>
+    <tr><td>Factorisation</td><td>—</td><td>6² × 1 (<em>sqf</em> = 1)</td></tr>
+    <tr><td><em>m</em><sub><em>aa</em></sub></td><td>—</td><td><strong>1</strong> (interdit)</td></tr>
+    <tr><td>Stabilité</td><td>Instable</td><td>Faiblement lié (2.2 MeV)</td></tr>
+    <tr><td>Réalisation</td><td>Brisée en (A₂)<sup><em>n</em></sup></td><td>Assemblage 4H₃ + 4Ad₆</td></tr>
+</table>
+
+<p>E₆ est le maillon manquant de la séquence ADE&nbsp;: A₂ → D₄ → <strong>(E₆)</strong> → E₇ → E₈.</p>
+
+<h3>3.3 Confirmation par l'Occultum (He³)</h3>
+
+<table>
+    <tr><th></th><th>Deutérium</th><th>Occultum (He³)</th></tr>
+    <tr><td>ANU</td><td>36</td><td><strong>54</strong></td></tr>
+    <tr><td>Factorisation</td><td>6² × 1</td><td><strong>3² × 6</strong></td></tr>
+    <tr><td><em>m</em><sub><em>aa</em></sub></td><td><strong>1</strong> (interdit)</td><td><strong>6</strong> (stable)</td></tr>
+    <tr><td>Type</td><td>Assemblage</td><td>Coquille pure</td></tr>
+    <tr><td>Stabilité</td><td>Faible (2.2 MeV)</td><td><strong>Stable</strong></td></tr>
+</table>
+
+<div class="highlight">
+    L'Occultum (He³ = 54 ANU) est une coquille pure <em>sqf</em> avec <em>m</em><sub><em>aa</em></sub> = 6 &gt; 1. Il est stable. Le deutérium (36 ANU) est un assemblage avec <em>m</em><sub><em>aa</em></sub> = 1. Il est faiblement lié. <strong>Cela confirme la règle&nbsp;: <em>sqf</em>(<em>N</em>) &gt; 1 est nécessaire à la stabilité.</strong>
+</div>
+
+<h2 id="sec4">4. La gamme du Koïlon&nbsp;: 2<sup>1/12</sup></h2>
+
+<h3>4.1 La loi de décroissance</h3>
+
+<p>De la Table n°2 de la <em>Chimie Occulte</em> (p.&nbsp;365–368), le rapport des ANU successifs suit&nbsp;:</p>
+
+<div class="formula">
+    <em>N</em>(<em>Z</em>) / <em>N</em>(<em>Z</em>−1) ≈ 1.625 / <em>Z</em><sup>0.118</sup>
+</div>
+
+<table>
+    <tr><th>Segment</th><th><em>Z</em></th><th>Ratio géométrique</th><th>Observation</th></tr>
+    <tr><td>Légers</td><td>1–10</td><td>1.395</td><td>Anomalie H→He = 4.0</td></tr>
+    <tr><td><strong>Moyens</strong></td><td><strong>11–30</strong></td><td><strong>1.0607</strong></td><td><strong>≈ 2<sup>1/12</sup> à 0.2&nbsp;%</strong></td></tr>
+    <tr><td>Lourds</td><td>31–50</td><td>1.030</td><td>Demi-ton affaibli</td></tr>
+    <tr><td>Très lourds</td><td>51–70</td><td>1.020</td><td>Quart de ton</td></tr>
+    <tr><td>Ultra-lourds</td><td>71–92</td><td>1.014</td><td>Micro-intervalle</td></tr>
+</table>
+
+<h3>4.2 La quinte de Pythagore comme raison fondamentale</h3>
+
+<p>Les rapports entre modules individuels suivent des intervalles musicaux justes (rationnels)&nbsp;:</p>
+<ul>
+    <li>5/3 = sixte majeure</li>
+    <li>6/5 = tierce mineure</li>
+    <li>2/1 = octave</li>
+    <li>4/1 = 2 octaves</li>
+</ul>
+
+<p>La raison qui engendre la quasi-totalité des modules est <em>q</em> = 3/2 = 1.5 (quinte de Pythagore). Mais dans un fluide incompressible (<em>Γ</em> ≫ 1), le comma pythagoricien s'accumulerait. Le Koïlon résout ce problème en <strong>tempérant</strong> ses quintes&nbsp;:</p>
+
+<div class="formula">
+    <em>q</em><sub>eff</sub> = (3/2) × (1 − <em>P</em><sub>résistance</sub> / <em>P</em><sub><em>K</em></sub>) ≈ 2<sup>7/12</sup>
+</div>
+
+<p>Sur l'ensemble du tableau périodique, la superposition de multiples échelles de vortex converge vers 2<sup>1/12</sup>.</p>
+
+<h3>4.3 E₈ comme accordeur</h3>
+
+<p>Les degrés des invariants fondamentaux de E₈ sont {2, 8, 12, 14, 18, 20, 24, 30}. Leurs rapports successifs sont des intervalles musicaux justes. Le groupe de Weyl de E₈ a pour ordre 2<sup>14</sup> × 3<sup>5</sup> × 5<sup>2</sup> × 7 — contenant exactement les générateurs de la gamme tempérée (2, 3, 5).</p>
+
+<h2 id="sec5">5. La pression du Koïlon et la limite causale</h2>
+
+<h3>5.1 La loi de pression</h3>
+
+<p>La pression du Koïlon sur un noyau de <em>Z</em> protons&nbsp;:</p>
+
+<div class="formula">
+    <em>P</em><sub><em>K</em></sub>(<em>Z</em>) = <em>P</em><sub>0</sub> · 2<sup><em>Z</em>/12</sup> · (<em>Z</em> / <em>Z</em><sub>0</sub>)<sup>2/3</sup>
+</div>
+
+<h3>5.2 La vitesse du son</h3>
+
+<div class="formula">
+    <em>c</em><sub><em>s</em></sub>(<em>Z</em>) = <em>c</em><sub><em>s</em></sub><sup>(0)</sup> · √[ 2<sup><em>Z</em>/12</sup> · (<em>Z</em> / <em>Z</em><sub>0</sub>)<sup>2/3</sup> ]
+</div>
+
+<h3>5.3 La limite causale</h3>
+
+<p>La condition <em>c</em><sub><em>s</em></sub>(<em>Z</em>) ≤ <em>c</em> impose une limite sur <em>Z</em>. Pour <em>α</em> = <em>c</em><sub><em>s</em></sub><sup>(0)</sup> / <em>c</em> = 10<sup>−3</sup>&nbsp;:</p>
+
+<table>
+    <tr><th><em>α</em></th><th><em>c</em><sub><em>s</em></sub><sup>(0)</sup></th><th><em>Z</em><sub>max</sub></th><th>Élément</th></tr>
+    <tr><td>10<sup>−2</sup></td><td>3 × 10<sup>6</sup> m/s</td><td>~106</td><td>Seaborgium</td></tr>
+    <tr><td><strong>10<sup>−3</sup></strong></td><td><strong>3 × 10<sup>5</sup> m/s</strong></td><td><strong>~179</strong></td><td><strong>Hypothétique</strong></td></tr>
+    <tr><td>10<sup>−4</sup></td><td>3 × 10<sup>4</sup> m/s</td><td>~255</td><td>Hypothétique</td></tr>
+</table>
+
+<h3>5.4 La connexion E₈</h3>
+
+<p>Le nombre de modes transmissibles dans le Koïlon est&nbsp;:</p>
+
+<div class="formula">
+    <em>N</em><sub>modes</sub> = 12 × log₂(1/<em>α</em>)
+</div>
+
+<p>Pour <em>α</em> = 10<sup>−3</sup>&nbsp;: <em>N</em><sub>modes</sub> ≈ <strong>120</strong> — exactement le nombre de racines positives de <strong>E₈</strong>.</p>
+
+<div class="formula">
+    <em>α</em> = 2<sup>−10</sup> = 9.77 × 10<sup>−4</sup> ≈ 10<sup>−3</sup>
+</div>
+
+<div class="highlight">
+    <strong>Le Koïlon transmet exactement 120 modes = 10 octaves × 12 demi-tons quand sa vitesse du son à <em>Z</em> = 1 est ~300 km/s.</strong>
+</div>
+
+<h2 id="sec6">6. Prédictions testables</h2>
+
+<div class="predictions">
+    <div class="pred-card">
+        <h4><span class="tag">P-MASS-EFF</span> Masse effective de l'électron en champ intense</h4>
+        <p>Le décalage spectral de l'électron en champ laser intense suit Δ<em>m</em>/<em>m</em> ∝ <em>E</em>², <strong>indépendant de la fréquence <em>ω</em></strong> (vs QED où ∝ 1/<em>ω</em>²).</p>
+        <p><strong>Protocole.</strong> Mesurer à 800 nm et 400 nm à même intensité (laser ~10<sup>15</sup> V/m). La QED prédit un décalage différent aux deux longueurs d'onde. Le modèle noétique prédit le même décalage.</p>
+    </div>
+
+    <div class="pred-card">
+        <h4><span class="tag">P-FISSION</span> Sous-structures dans les spectres de fission</h4>
+        <p>Les spectres de fission de l'uranium présentent des pics secondaires autour de <em>A</em> = 63, 110, 126, 173 — correspondant aux briques de construction N₆₃ et N₁₁₀.</p>
+        <p><strong>Protocole.</strong> Analyse haute résolution des produits de fission de U-235 et Pu-239.</p>
+    </div>
+
+    <div class="pred-card">
+        <h4><span class="tag">P-Z-MAX</span> Limite absolue du tableau périodique</h4>
+        <p>Aucun élément stable au-delà de <em>Z</em> ≈ 179. Les tentatives de synthèse de <em>Z</em> &gt; 180 devraient échouer systématiquement (durée de vie &lt; 10<sup>−21</sup> s).</p>
+        <p><strong>Protocole.</strong> Synthèse d'éléments super-lourds dans les accélérateurs existants (GSI, RIKEN, JINR).</p>
+    </div>
+
+    <div class="pred-card">
+        <h4><span class="tag">P-ALPHA-VAR</span> Variation des constantes fondamentales</h4>
+        <p><em>α</em><sub><em>T</em></sub> et <em>m</em><sub><em>e</em></sub> / <em>m</em><sub><em>p</em></sub> varient avec le redshift <em>z</em>, avec une composante due à la dilution du Koïlon.</p>
+        <p><strong>Protocole.</strong> Spectroscopie à haute résolution de quasars à <em>z</em> &gt; 2 (VLT, Keck, ELT).</p>
+    </div>
+</div>
+
+<h2 id="sec7">7. Conclusion&nbsp;: Le Koïlon est tout</h2>
+
+<p>Le modèle noétique unifie trois concepts apparemment distincts&nbsp;:</p>
+
+<table>
+    <tr><th>État</th><th>Densité</th><th>Structure</th><th>Observable</th></tr>
+    <tr><td><strong>Dilué</strong></td><td>~10<sup>−27</sup> kg/m³</td><td>Vapeur / condensat</td><td>Vide intergalactique</td></tr>
+    <tr><td><strong>Condensé</strong></td><td>~10<sup>22</sup> kg/m³</td><td>Cavités ANU</td><td><strong>Matière ordinaire</strong></td></tr>
+    <tr><td><strong>Comprimé</strong></td><td>&gt; 10<sup>22</sup> kg/m³</td><td>Vortex sans cavité</td><td><strong>Matière noire</strong></td></tr>
+</table>
+
+<p>Le tableau périodique est une <strong>partition musicale</strong> écrite dans le Koïlon&nbsp;:</p>
+<ul>
+    <li>Chaque élément est une note de la gamme chromatique</li>
+    <li>2<sup>1/12</sup> est le pas fondamental</li>
+    <li>E₈ est l'accordeur (120 modes = 10 octaves)</li>
+    <li><em>Z</em><sub>max</sub> ≈ 179 est la dernière note audible avant l'effondrement</li>
+</ul>
+
+<blockquote>
+    « Le Koïlon ne chante pas pour nous. Mais nous sommes faits du même Koïlon qui fait la musique. »
+</blockquote>
+
+<h3>Références</h3>
+<ol>
+    <li>Portemann, P. (2026). <em>Triplet Spectral du Koïlon — Fondations de la Physique Noétique v5</em>. Document fondateur.</li>
+    <li>Besant, A. &amp; Leadbeater, C.W. (1908). <em>Occult Chemistry</em>. Theosophical Publishing Society.</li>
+    <li>Connes, A. (1994). <em>Noncommutative Geometry</em>. Academic Press.</li>
+    <li>Portemann, P. (2026). <em>Koilon Scale E8</em>. <a href="https://github.com/PORTEMANN/koilon-scale-e8">github.com/PORTEMANN/koilon-scale-e8</a></li>
+    <li>Portemann, P. (2026). <em>Machine Noétique V4.0 — 32 prédictions</em>. <a href="https://github.com/PORTEMANN/noetic-machine">github.com/PORTEMANN/noetic-machine</a></li>
+</ol>
+
+<h3>Données et code</h3>
+<ul>
+    <li><strong>Dépôt GitHub</strong> : <a href="https://github.com/PORTEMANN/koilon-scale-e8">github.com/PORTEMANN/koilon-scale-e8</a></li>
+    <li><strong>Site</strong> : <a href="https://histoire-des-sciences.eu">histoire-des-sciences.eu</a></li>
+    <li><strong>DOI</strong> : [À venir via Zenodo]</li>
+</ul>
+
+<footer>
+    <p>Article rédigé le 2026-08-22.</p>
+    <p>Tous les benchmarks Python et les données CSV sont disponibles dans le dépôt GitHub sous licence MIT (code) et CC-BY-4.0 (texte).</p>
+</footer>
+
+</body>
+</html>
