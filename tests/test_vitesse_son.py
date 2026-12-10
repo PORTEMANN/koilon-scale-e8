@@ -71,15 +71,30 @@ def test_pressure_formula():
 
 
 def test_dispersion_relation():
-    """B10 : Relation de dispersion omega(k) = omega_0 * 2^(k/k0)"""
+    """B10 : Relation de dispersion omega(k) = omega_0 * 2^(k/k0)
+
+    Correctif 2026-12-03 (cause d'ingénierie) : pour omega = 2^(k/k0),
+    v_groupe/v_phase = ln(2)·k/k0 — l'inégalité v_groupe >= v_phase
+    n'est vraie que pour k >= k0/ln(2) ≈ 1,443. L'assertion
+    universelle était mathématiquement fausse ; le test vérifie
+    désormais l'identité exacte et le domaine réel de l'inégalité.
+    """
     k = np.linspace(0.1, 20, 500)
     k0 = 1.0
     omega = 2**(k/k0)
     v_phase = omega / k
     v_group = np.log(2) / k0 * 2**(k/k0)
 
-    # La vitesse de groupe doit etre >= vitesse de phase
-    assert np.all(v_group >= v_phase), "v_groupe doit etre >= v_phase"
+    # Identité exacte de la dispersion exponentielle
+    assert np.allclose(v_group, np.log(2) * (k / k0) * v_phase), \
+        "v_groupe = ln(2)·(k/k0)·v_phase"
+    # Inégalité v_groupe >= v_phase sur son domaine réel
+    seuil = k0 / np.log(2)
+    au_dela = k >= seuil
+    assert np.all(v_group[au_dela] >= v_phase[au_dela]), \
+        f"v_groupe >= v_phase pour k >= k0/ln(2) = {seuil:.4f}"
+    assert np.all(v_group[~au_dela] < v_phase[~au_dela]), \
+        "v_groupe < v_phase pour k < k0/ln(2) (dispersion anomale)"
     print(f"  v_phase(1)  = {v_phase[0]:.4f}")
     print(f"  v_groupe(1) = {v_group[0]:.4f}")
     print(f"  v_phase(10) = {v_phase[49]:.4f}")
